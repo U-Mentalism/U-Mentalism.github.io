@@ -18,9 +18,44 @@
           "added": 1779233369832
         }
       ],
-      "active": "3",
-      "added": "2026-08-23T15:28:31+01:00",
-      "epoch": 1787495311
+      "active": "1",
+      "added": "2026-12-21T06:10:45+00:00",
+      "epoch": 1797833445
+    },
+    "2": {
+      "list": [
+        {
+          "id": 1,
+          "url": "https://www.u-mentalism.com/papers/2021-wo-u-mentalism-patent.pdf",
+          "doi": null,
+          "title": "WO 2021/235960 — U-Mentalism patent",
+          "added": 0
+        },
+        {
+          "id": 2,
+          "url": "https://www.u-mentalism.com/papers/2021-ijwest-cinematic-supercomputation.pdf",
+          "doi": "10.5121/ijwest.2021.12101",
+          "title": "Cinematic Supercomputation — IJWesT, 2021",
+          "added": 0
+        },
+        {
+          "id": 3,
+          "url": "https://www.u-mentalism.com/papers/2026-um-cal-frame-conversion-lateralization.pdf",
+          "doi": null,
+          "title": null,
+          "added": 1797832632095
+        },
+        {
+          "id": 4,
+          "url": "https://www.u-mentalism.com/papers/2026-um-jetc-photonic-quantum-native-architecture.pdf",
+          "doi": null,
+          "title": null,
+          "added": 1797832642282
+        }
+      ],
+      "active": "4",
+      "added": "2026-12-21T06:10:45+00:00",
+      "epoch": 1797833445
     }
   }
 }
